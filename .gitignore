@@ -1,0 +1,28 @@
+# Backup files
+*.backup.*
+*.bak
+*.old
+
+# Test files
+test_*.so
+test_lib*.so
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Exclude test .so files but keep libx.so
+test_*.so
+!libx.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
