@@ -1,0 +1,22 @@
+# Ignore common build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+
+# Debug / symbols
+*.pdb
+*.dSYM/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
